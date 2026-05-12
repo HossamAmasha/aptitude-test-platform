@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aptitude Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container test-box">
+        <div class="test-header">
+            <h1>Aptitude Test</h1>
+            <div id="timerDisplay">45:00</div>
+        </div>
+
+        <div class="progress-row">
+            <p id="progressText">Q 1 of 50</p>
+        </div>
+
+        <div class="progress-bar">
+            <div id="progressFill" class="progress-fill"></div>
+        </div>
+
+        <div class="question-card">
+            <h2 id="questionText">Loading question...</h2>
+
+            <div id="optionsContainer" class="options-container"></div>
+        </div>
+
+        <p id="testMessage" class="message"></p>
+
+        <div class="nav-buttons">
+            <button id="nextBtn" type="button">Next</button>
+            <button id="submitBtn" type="button">Submit Test</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
